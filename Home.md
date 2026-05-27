@@ -9,6 +9,13 @@ This wiki documents everything: the design decisions, the tech stack, the featur
 It's written for anyone who wants to understand not just what I built, but how and why I built it.
 
 ## Table of Contents
-[text](url)
+- [The Idea & Motivation](The-Idea-&-Motivation)
+- [Planning & Design](Planning-&-Design)
+- [Building the App](Building-the-App)
+- [Features Deep Dive](Features-Deep-Dive)
+- [Testing](Testing)
+- [Deployment & Lessons Learned](Deployment-&-Lessons-Learned)
+
 
 ## Live Site
+[JobFit Live Site](https://job-fit-rosy.vercel.app/)
