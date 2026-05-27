@@ -1,0 +1,1 @@
+Built by Fawaz Mansoor · [Live Demo](https://job-fit-rosy.vercel.app/) · [GitHub](https://github.com/fawazm30) · [LinkedIn](www.linkedin.com/in/fawaz-mansoor)
