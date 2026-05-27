@@ -18,4 +18,4 @@ It's written for anyone who wants to understand not just what I built, but how a
 
 
 ## Live Site
-[JobFit Live Demo](https://job-fit-rosy.vercel.app/)
+[🌐 JobFit Live Demo](https://job-fit-rosy.vercel.app/)
